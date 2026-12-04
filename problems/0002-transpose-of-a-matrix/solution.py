@@ -1,4 +1,3 @@
-import numpy as np
 def transpose_matrix(a: list[list[int|float]]) -> list[list[int|float]]:
     """
     Transpose a 2D matrix by swapping rows and columns.
@@ -9,6 +8,11 @@ def transpose_matrix(a: list[list[int|float]]) -> list[list[int|float]]:
     Returns:
         The transposed matrix of shape (n, m)
     """
-    a = np.array(a)
-    return a.T
+    transposed = []
+    for col in range(len(a[0])):
+        new_row = []
+        for row in range(len(a)):
+            new_row.append(a[row][col])
+        transposed.append(new_row)
+    return transposed
     pass
