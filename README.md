@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**20** solved · 8 problems · 0 labs · 6 math · 6 intuition
+**21** solved · 8 problems · 0 labs · 7 math · 6 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -31,6 +31,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Matrix Multiplication](https://www.deep-ml.com/math-problems/10) | medium | 2026-12-04 | [solution](math/0010-matrix-multiplication) |
 | [Scaling Efficiency Across N GPUs](https://www.deep-ml.com/math-problems/682) | medium | 2026-12-07 | [solution](math/0682-scaling-efficiency-across-n-gpus) |
 | [Schur Complements and the Partitioned Inverse](https://www.deep-ml.com/math-problems/409) | medium | 2026-12-06 | [solution](math/0409-schur-complements-and-the-partitioned-inverse) |
+| [Woodbury, Sherman-Morrison and the Matrix Determinant Lemma](https://www.deep-ml.com/math-problems/410) | medium | 2026-12-07 | [solution](math/0410-woodbury-sherman-morrison-and-the-matrix-determinant-lemma) |
 
 ## Intuition
 
