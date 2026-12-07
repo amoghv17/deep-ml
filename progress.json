@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T20:09:36.167Z",
+  "generated_at": "2026-12-07T20:16:59.014Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -296,6 +296,17 @@
       "path": "math/0013-solving-linear-systems",
       "first_solved_at": "2026-12-07T20:09:35.606Z",
       "last_pushed_at": "2026-12-07T20:09:35.606Z"
+    },
+    "math:15": {
+      "kind": "math",
+      "id": "15",
+      "title": "Matrix Decompositions: LU and QR",
+      "difficulty": "hard",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/math-problems/15",
+      "path": "math/0015-matrix-decompositions-lu-and-qr",
+      "first_solved_at": "2026-12-07T20:16:58.413Z",
+      "last_pushed_at": "2026-12-07T20:16:58.413Z"
     }
   }
 }
