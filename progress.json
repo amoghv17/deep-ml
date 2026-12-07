@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T21:49:56.057Z",
+  "generated_at": "2026-12-07T03:51:35.324Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -237,6 +237,17 @@
       "path": "math/0409-schur-complements-and-the-partitioned-inverse",
       "first_solved_at": "2026-12-06T21:49:55.324Z",
       "last_pushed_at": "2026-12-06T21:49:55.324Z"
+    },
+    "math:682": {
+      "kind": "math",
+      "id": "682",
+      "title": "Scaling Efficiency Across N GPUs",
+      "difficulty": "medium",
+      "category": "ML Compilers",
+      "url": "https://www.deep-ml.com/math-problems/682",
+      "path": "math/0682-scaling-efficiency-across-n-gpus",
+      "first_solved_at": "2026-12-07T03:51:33.875Z",
+      "last_pushed_at": "2026-12-07T03:51:33.875Z"
     }
   }
 }
