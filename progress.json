@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T20:06:04.396Z",
+  "generated_at": "2026-12-07T20:06:13.339Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -282,7 +282,7 @@
       "url": "https://www.deep-ml.com/problems/1774",
       "path": "problems/1774-woodbury-sherman-morrison-and-the-determinant-lemma",
       "first_solved_at": "2026-12-07T20:06:03.842Z",
-      "last_pushed_at": "2026-12-07T20:06:03.842Z",
+      "last_pushed_at": "2026-12-07T20:06:12.831Z",
       "language": "python",
       "lines": 49
     }
