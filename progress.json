@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T21:56:26.228Z",
+  "generated_at": "2026-12-11T17:59:44.798Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -392,6 +392,19 @@
       "path": "math/0034-least-squares-and-the-normal-equations",
       "first_solved_at": "2026-12-10T21:56:09.216Z",
       "last_pushed_at": "2026-12-10T21:56:24.938Z"
+    },
+    "problem:66": {
+      "kind": "problem",
+      "id": "66",
+      "title": "Implement Orthogonal Projection of a Vector onto a Line",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/66",
+      "path": "problems/0066-implement-orthogonal-projection-of-a-vector-onto-a-line",
+      "first_solved_at": "2026-12-11T17:59:43.966Z",
+      "last_pushed_at": "2026-12-11T17:59:43.966Z",
+      "language": "python",
+      "lines": 25
     }
   }
 }
