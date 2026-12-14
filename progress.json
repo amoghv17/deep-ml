@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T18:38:24.813Z",
+  "generated_at": "2026-12-14T20:10:20.155Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -431,6 +431,19 @@
       "last_pushed_at": "2026-12-11T18:38:24.230Z",
       "language": "python",
       "lines": 32
+    },
+    "problem:1820": {
+      "kind": "problem",
+      "id": "1820",
+      "title": "Recursive Least Squares for Simple Linear Regression",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/1820",
+      "path": "problems/1820-recursive-least-squares-for-simple-linear-regression",
+      "first_solved_at": "2026-12-14T20:10:19.513Z",
+      "last_pushed_at": "2026-12-14T20:10:19.513Z",
+      "language": "python",
+      "lines": 28
     }
   }
 }
