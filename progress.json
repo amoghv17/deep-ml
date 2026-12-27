@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T04:49:47.365Z",
+  "generated_at": "2026-12-27T00:32:48.404Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -542,6 +542,19 @@
       "path": "math/0011-determinants-and-trace",
       "first_solved_at": "2026-12-26T04:49:48.992Z",
       "last_pushed_at": "2026-12-26T04:49:48.992Z"
+    },
+    "intuition:fair-share": {
+      "kind": "intuition",
+      "id": "fair-share",
+      "title": "Fair share",
+      "difficulty": "easy",
+      "category": "What’s typical",
+      "url": "https://www.deep-ml.com/intuition/fair-share",
+      "path": "intuition/fair-share-fair-share",
+      "first_solved_at": "2026-12-27T00:32:47.711Z",
+      "last_pushed_at": "2026-12-27T00:32:47.711Z",
+      "language": "python",
+      "lines": 11
     }
   }
 }
